@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今天吃什么</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🍽️ 今天吃什么？</h1>
+        <div class="food-display">
+            <div class="food-wheel" id="foodWheel">
+                <!-- 食物类型将通过JavaScript动态添加 -->
+            </div>
+            <div class="result" id="result"></div>
+        </div>
+        <button class="select-btn" id="selectBtn">
+            <i class="fas fa-dice"></i> 开始选择
+        </button>
+        <div class="history-controls">
+            <button class="history-btn" id="toggleHistoryBtn">
+                <i class="fas fa-history"></i> 选择历史
+            </button>
+            <button class="history-btn" id="clearHistoryBtn">
+                <i class="fas fa-trash"></i> 清除历史
+            </button>
+        </div>
+        <div class="history-section" id="historySection">
+            <h2 class="history-title">选择历史</h2>
+            <div class="history-list" id="historyList"></div>
+        </div>
+        <!-- 音效元素 -->
+        <audio id="spinSound" preload="auto">
+            <source src="https://www.soundjay.com/mechanical/sounds/slot-machine-spin-01.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="winSound" preload="auto">
+            <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
